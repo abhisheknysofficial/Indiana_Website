@@ -1,0 +1,51 @@
+.imgLogo {
+  object-fit: contain;
+}
+
+.imgLogo.sm {
+  height: 44px;
+  width: auto;
+}
+
+.imgLogo.md {
+  height: 64px;
+  width: auto;
+}
+
+.imgLogo.lg {
+  height: 120px;
+  width: auto;
+}
+
+.textLogo {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-display);
+  color: var(--color-accent);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  text-transform: lowercase;
+}
+
+.textLogo.sm {
+  font-size: 1.5rem;
+}
+
+.textLogo.md {
+  font-size: 2.1rem;
+}
+
+.textLogo.lg {
+  font-size: 3.5rem;
+}
+
+.textLogoTagline {
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  font-size: 0.62rem;
+  letter-spacing: 0.3em;
+  color: var(--color-base);
+  margin-top: 0.35em;
+  font-weight: 500;
+}

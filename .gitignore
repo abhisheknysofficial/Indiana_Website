@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env*.local
+npm-debug.log*
+
+# Raw design originals (.ai/.pdf/unprocessed photos) — not served by the site.
+# Kept locally for reference; only the processed files in public/assets are tracked.
+/assets-source/

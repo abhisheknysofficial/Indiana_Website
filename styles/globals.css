@@ -1,0 +1,198 @@
+:root {
+  /* Brand color system — do not hardcode hex values in components, use these */
+  --color-primary: #6b0f1a; /* Deep Maroon — backgrounds, headers */
+  --color-accent: #c89b3c; /* Antique Gold — CTAs, dividers, highlights */
+  --color-base: #f5efe6; /* Warm Ivory — light sections, text on dark */
+  --color-ink: #1a1310; /* Near-Black — body text, footer */
+  --color-pop: #e8a33d; /* Saffron — badges, hover states, rating stars */
+
+  --color-primary-light: #8a1a28;
+  --color-primary-dark: #4a0a12;
+  --color-accent-soft: rgba(200, 155, 60, 0.15);
+  --color-overlay: rgba(26, 19, 16, 0.6);
+
+  --font-display: var(--font-cinzel), "Cinzel", serif;
+  --font-body: var(--font-poppins), "Poppins", sans-serif;
+
+  --section-pad-y: clamp(4rem, 8vw, 8rem);
+  --container-pad-x: clamp(1.25rem, 5vw, 4rem);
+  --max-width: 1400px;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-base);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--container-pad-x);
+  padding-right: var(--container-pad-x);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem 2.1rem;
+  border-radius: 2px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease, color 0.35s ease;
+  white-space: nowrap;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+
+.btn-primary:hover {
+  background: var(--color-pop);
+  box-shadow: 0 10px 30px -10px rgba(200, 155, 60, 0.6);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--color-accent);
+  color: var(--color-base);
+}
+
+.btn-outline:hover {
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+
+.divider {
+  width: 64px;
+  height: 2px;
+  background: var(--color-accent);
+  border: none;
+  margin: 1.25rem 0;
+}
+
+/* Custom cursor dot (desktop, fine pointer only) */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-pop);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-accent);
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: width 0.25s ease, height 0.25s ease, border-color 0.25s ease, opacity 0.3s ease;
+}
+
+.cursor-ring--active {
+  width: 54px;
+  height: 54px;
+  border-color: var(--color-pop);
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none;
+  }
+}
