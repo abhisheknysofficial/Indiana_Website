@@ -21,7 +21,7 @@ export default function Home() {
         <title>{`${business.fullName} — ${business.tagline} in ${business.city}`}</title>
         <meta
           name="description"
-          content={`${business.fullName} in ${business.city}. ${business.tagline}. Grand Opening — All You Can Eat, Happy Hour Food, Vegetarian Options.`}
+          content={`${business.fullName} in ${business.city}. ${business.tagline}. Now Open — All You Can Eat, Happy Hour Food, Vegetarian Options.`}
         />
       </Head>
 

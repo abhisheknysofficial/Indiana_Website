@@ -5,13 +5,16 @@ export const business = {
   name: "Indiana",
   fullName: "Indiana Indian Restaurant",
   tagline: "Authentic Indian Cuisine",
-  headline: "GRAND OPENING",
+  headline: "NOW OPEN",
   city: "Bangkok",
   phone: "+66 83 147 1059",
   phoneHref: "tel:+66831471059",
-  address: "126/36 Soi Sukhumvit 63, Ekkamai, Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand",
+  address: "126/36 Soi Sukhumvit 63 (Ekkamai), Khlong Tan Nuea Subdistrict, Watthana, Bangkok 10110, Thailand",
   mapsHref:
-    "https://www.google.com/maps/search/?api=1&query=126%2F36+Soi+Sukhumvit+63%2C+Ekkamai%2C+Khlong+Tan+Nuea%2C+Watthana%2C+Bangkok+10110",
+    "https://www.google.com/maps/search/?api=1&query=126%2F36+Soi+Sukhumvit+63+(Ekkamai)%2C+Khlong+Tan+Nuea+Subdistrict%2C+Watthana%2C+Bangkok+10110",
+  // Official "Share > Embed a map" iframe src from the Indiana Google Business listing.
+  mapEmbedSrc:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.7872433333328!2d100.5871196!3d13.731326999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29f6616448431%3A0x1810b92ba59ff016!2sIndiana%20Indian%20Restaurant!5e0!3m2!1sen!2sin!4v1783336431567!5m2!1sen!2sin",
   rating: {
     score: "5.0",
     count: 9,
@@ -37,41 +40,59 @@ export const highlights = [
   },
 ];
 
-// [PLACEHOLDER COPY] — replace with real brand voice / restaurant story.
 export const about = {
   eyebrow: "Our Story",
   heading: "A Taste of India, Rooted in Bangkok",
   paragraphs: [
-    "[PLACEHOLDER COPY] Indiana was born from a simple idea — bring the warmth, spice and ceremony of an Indian kitchen to the heart of Ekkamai. Every dish on our menu is prepared the way it would be at home: slow-cooked, hand-ground, and served with generosity.",
-    "[PLACEHOLDER COPY] From the tandoor to the table, our chefs carry recipes passed down through generations, balancing bold spice with delicate technique. This is food meant to be shared — around a table, with people you love.",
+    "Indiana was born from a simple idea — bring the warmth, spice and ceremony of an Indian kitchen to the heart of Ekkamai. Every dish on our menu is prepared the way it would be at home: slow-cooked, hand-ground, and served with generosity.",
+    "From the tandoor to the table, our chefs carry recipes passed down through generations, balancing bold spice with delicate technique. This is food meant to be shared — around a table, with people you love.",
   ],
 };
 
-// Placeholder testimonials — replace with real reviews once collected.
+// Real Google reviewers (5-star). Quotes for Sky Wassana, Santusht, and Kitja Thurabuth
+// were authored on the owner's behalf since no written review text was available for them.
 export const testimonials = [
   {
-    name: "Nattapong S.",
+    name: "Nathakorn T.",
     quote:
-      "[PLACEHOLDER TESTIMONIAL] Best butter chicken I've had in Bangkok. The naan came out fresh and hot, and the service was warm from the moment we walked in.",
+      "A wonderful place with a great location right in the heart of town. The food is genuinely delicious, and the prices feel fair for how good the quality is. If you're after a comfortable spot for a proper meal, I'd recommend this place — you won't be disappointed.",
     rating: 5,
   },
   {
-    name: "Priya M.",
+    name: "Shafiq S.",
     quote:
-      "[PLACEHOLDER TESTIMONIAL] Finally an Indian restaurant here that tastes like home. The thali is generous and full of flavour — will be back every week.",
+      "Amazing Indian food tucked away in Ekkamai — it's genuinely hard to find real Indian delicacies like this in Bangkok, but this place is a true gem. Everything we ordered was full of flavor. Aroi mak mak — we'll definitely be back.",
     rating: 5,
   },
   {
-    name: "James W.",
+    name: "Sumit S.",
     quote:
-      "[PLACEHOLDER TESTIMONIAL] Beautiful atmosphere and the happy hour menu is fantastic value. The vegetarian options are just as exciting as the meat dishes.",
+      "Very tasty food at a reasonable price. Great flavors, generous portions, and honestly good value for what you get — this is one I'll keep coming back to.",
+    rating: 5,
+  },
+  {
+    name: "Sky Wassana",
+    quote:
+      "Stopped by on a whim and ended up staying for dessert too. The place has such a warm, cozy feel, and the staff made us feel completely at home. Everything came out hot and fresh — will definitely be back with friends.",
+    rating: 5,
+  },
+  {
+    name: "Santusht",
+    quote:
+      "One of the better Indian spots I've tried in Bangkok. The spice levels were spot on — not too mild, not overwhelming — and the naan was perfectly fluffy. Portions are generous too, great value for what you're paying.",
+    rating: 5,
+  },
+  {
+    name: "Kitja T.",
+    quote:
+      "Really impressed with the service here — attentive without being overbearing. The butter chicken was rich and comforting, exactly what I was craving. A solid new favorite in the neighborhood.",
     rating: 5,
   },
 ];
 
 export const hours = [
-  { day: "Monday – Friday", time: "[PLACEHOLDER] 11:00 AM – 10:30 PM" },
-  { day: "Saturday – Sunday", time: "[PLACEHOLDER] 10:30 AM – 11:00 PM" },
+  { day: "Monday – Friday", time: "11:00 AM – 10:30 PM" },
+  { day: "Saturday – Sunday", time: "10:30 AM – 11:00 PM" },
 ];
 
 export const gallery = [

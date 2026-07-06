@@ -8,12 +8,14 @@ export default function Location() {
     <section id="location" className={styles.section}>
       <div className={`container ${styles.grid}`}>
         <Reveal direction="right" className={styles.mapWrap}>
-          <div className={styles.mapPlaceholder}>
-            <span className={styles.mapLabel}>
-              [MAP PLACEHOLDER]
-              <br />
-              Embed a Google Maps iframe here once an API key is available
-            </span>
+          <div className={styles.mapFrame}>
+            <iframe
+              src={business.mapEmbedSrc}
+              title={`Map to ${business.fullName}`}
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
           </div>
         </Reveal>
 
