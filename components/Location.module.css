@@ -1,0 +1,75 @@
+.section {
+  background: var(--color-ink);
+  color: var(--color-base);
+  padding: var(--section-pad-y) 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.mapPlaceholder {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  border-radius: 4px;
+  background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border: 1px dashed rgba(200, 155, 60, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.mapLabel {
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  letter-spacing: 0.03em;
+  opacity: 0.85;
+}
+
+.heading {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  color: var(--color-base);
+  margin-top: 0.25rem;
+}
+
+.infoRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+.infoIcon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.infoText {
+  font-size: 0.95rem;
+  color: var(--color-base);
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+.hoursList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cta {
+  margin-top: 2.25rem;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
