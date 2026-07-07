@@ -1,4 +1,4 @@
-import { Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Facebook, Instagram, MessageCircle, MessageSquare } from "lucide-react";
 import Logo from "./Logo";
 import { business, socials } from "@/data/siteData";
 import styles from "./Footer.module.css";
@@ -25,13 +25,34 @@ export default function Footer() {
         <div className={styles.column}>
           <h4 className={styles.colTitle}>Follow Us</h4>
           <div className={styles.socialRow}>
-            <a href={socials.facebook} aria-label="Facebook" className={styles.socialIcon}>
+            <a
+              href={socials.facebook}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Facebook"
+              className={styles.socialIcon}
+            >
               <Facebook size={18} />
             </a>
-            <a href={socials.instagram} aria-label="Instagram" className={styles.socialIcon}>
+            <a
+              href={socials.instagram}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Instagram"
+              className={styles.socialIcon}
+            >
               <Instagram size={18} />
             </a>
-            <a href={socials.line} aria-label="Line" className={styles.socialIcon}>
+            <a
+              href={socials.whatsapp}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="WhatsApp"
+              className={styles.socialIcon}
+            >
+              <MessageSquare size={18} />
+            </a>
+            <a href={socials.line} target="_blank" rel="noreferrer" aria-label="Line" className={styles.socialIcon}>
               <MessageCircle size={18} />
             </a>
           </div>

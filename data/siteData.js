@@ -119,7 +119,8 @@ export const videos = [
 ];
 
 export const socials = {
-  facebook: "#",
-  instagram: "#",
+  facebook: "https://www.facebook.com/indianabangkok",
+  instagram: "https://www.instagram.com/indianabangkok",
   line: "#",
+  whatsapp: "https://wa.me/66831471059",
 };
